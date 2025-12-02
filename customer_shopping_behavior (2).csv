@@ -1,0 +1,39 @@
+2025-12-02 01:05:47 IST LOG:  checkpoint starting: time
+2025-12-02 01:05:47 IST LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.112 s, sync=0.005 s, total=0.153 s; sync files=1, longest=0.005 s, average=0.005 s; distance=0 kB, estimate=300 kB; lsn=0/1844F18, redo lsn=0/1844EC0
+2025-12-02 01:07:29 IST FATAL:  password authentication failed for user "postgres"
+2025-12-02 01:07:29 IST DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2025-12-02 01:11:50 IST FATAL:  password authentication failed for user "postgres"
+2025-12-02 01:11:50 IST DETAIL:  Connection matched file "C:/Program Files/PostgreSQL/18/data/pg_hba.conf" line 117: "host    all             all             ::1/128                 scram-sha-256"
+2025-12-02 01:19:29 IST LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2025-12-02 01:22:53 IST FATAL:  database "customer_behavior" does not exist
+2025-12-02 01:27:25 IST FATAL:  database "customer_behavior" does not exist
+2025-12-02 01:28:41 IST FATAL:  database "customer_behavior" does not exist
+2025-12-02 01:34:38 IST FATAL:  database "customer_behavior" does not exist
+2025-12-02 01:35:21 IST ERROR:  relation "customer" does not exist at character 15
+2025-12-02 01:35:21 IST STATEMENT:  SELECT * FROM customer LIMIT 10;
+	
+2025-12-02 01:35:47 IST LOG:  checkpoint starting: time
+2025-12-02 01:35:55 IST ERROR:  relation "customer" does not exist at character 15
+2025-12-02 01:35:55 IST STATEMENT:  SELECT * FROM customer LIMIT 15;
+	
+2025-12-02 01:37:21 IST ERROR:  relation "customer" does not exist at character 15
+2025-12-02 01:37:21 IST STATEMENT:  SELECT * FROM customer LIMIT 20;
+	
+2025-12-02 01:37:35 IST LOG:  checkpoint complete: wrote 994 buffers (6.1%), wrote 1 SLRU buffers; 1 WAL file(s) added, 0 removed, 0 recycled; write=107.121 s, sync=0.125 s, total=107.302 s; sync files=302, longest=0.009 s, average=0.001 s; distance=4672 kB, estimate=4672 kB; lsn=0/1CD52D0, redo lsn=0/1CD5240
+2025-12-02 01:37:38 IST ERROR:  database "CREATE DATABASE customer_behavior;" is being accessed by other users
+2025-12-02 01:37:38 IST DETAIL:  There is 1 other session using the database.
+2025-12-02 01:37:38 IST STATEMENT:  DROP DATABASE IF EXISTS "CREATE DATABASE customer_behavior;";
+	
+2025-12-02 01:37:48 IST LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2025-12-02 01:37:48 IST LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2025-12-02 01:37:48 IST LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2025-12-02 01:38:57 IST ERROR:  database "CREATE DATABASE customer_behavior;" is being accessed by other users
+2025-12-02 01:38:57 IST DETAIL:  There is 1 other session using the database.
+2025-12-02 01:38:57 IST STATEMENT:  DROP DATABASE IF EXISTS "CREATE DATABASE customer_behavior;";
+	
+2025-12-02 01:39:18 IST LOG:  checkpoint starting: immediate force wait
+2025-12-02 01:39:18 IST LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.001 s, total=0.016 s; sync files=1, longest=0.001 s, average=0.001 s; distance=1 kB, estimate=4205 kB; lsn=0/1CD57E8, redo lsn=0/1CD5790
